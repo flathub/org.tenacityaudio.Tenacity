@@ -122,8 +122,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/nemtrif/utfcpp
-        tag: v5.0.1
-        commit: e8d9f678e249b8553a168c5b3656231745428a33
+        tag: v5.0.2
+        commit: d4287ab93858425e21c08654c04331260210b8d5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
